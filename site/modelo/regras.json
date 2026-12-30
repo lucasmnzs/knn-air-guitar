@@ -1,0 +1,8 @@
+{
+  "sobre": "ajustes de uso, explicados em docs/knn.md; ainda não escolhidos pelo estudo",
+  "k": 5,
+  "distancia": "euclidiana",
+  "corte": 0.8,
+  "votosMinimos": 0.6,
+  "quadrosSeguidos": 3
+}

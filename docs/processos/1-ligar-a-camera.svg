@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 356" width="1256" height="356" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#22303f">
+<title>Processo 1. Ligar a câmera</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#22303f"/></marker><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1256" height="356" fill="#ffffff"/>
+<text x="12" y="38" font-size="20" font-weight="600">Processo 1. Ligar a câmera</text>
+<rect x="8" y="64" width="1240" height="124" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="64" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 126.0) rotate(-90)" text-anchor="middle" font-weight="600">Pessoa</text>
+<rect x="8" y="188" width="1240" height="124" fill="#f7f9fb" stroke="#8a97a6"/>
+<rect x="8" y="188" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 250.0) rotate(-90)" text-anchor="middle" font-weight="600">Site</text>
+<polyline points="136,126 206,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="332,126 394,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="419,151 419,221" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="426.0" y="167.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="356,250 286,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="444,126 569,126 569,221" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="448.0" y="119.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="632,250 656,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="782,250 869,250 869,151" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="844,126 782,126" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="840.0" y="119.0" text-anchor="end" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="719,155 719,221" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<polyline points="894,126 1019,126 1019,221" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="898.0" y="119.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="1082,250 1152,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<circle cx="119.0" cy="126.0" r="17" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="119.0" y="160.0" text-anchor="middle" font-size="13">Abre o site</text>
+<rect x="206.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="123" text-anchor="middle">Ler o aviso</text>
+<text x="269.0" y="139" text-anchor="middle">de privacidade</text>
+<path d="M419.0 101.0 444.0 126.0 419.0 151.0 394.0 126.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 120.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="160.0" text-anchor="end" font-size="13">Aceita?</text>
+<rect x="356.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="419.0" y="247" text-anchor="middle">Tocar as cordas</text>
+<text x="419.0" y="263" text-anchor="middle">da abertura</text>
+<circle cx="269.0" cy="250.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="269.0" y="284.0" text-anchor="middle" font-size="13">Sem câmera</text>
+<rect x="506.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="247" text-anchor="middle">Carregar</text>
+<text x="569.0" y="263" text-anchor="middle">a rede (22 MB)</text>
+<rect x="656.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="719.0" y="247" text-anchor="middle">Pedir</text>
+<text x="719.0" y="263" text-anchor="middle">a câmera</text>
+<path d="M869.0 101.0 894.0 126.0 869.0 151.0 844.0 126.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M863.0 120.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="855.0" y="160.0" text-anchor="end" font-size="13">Permite?</text>
+<rect x="656.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="719.0" y="123" text-anchor="middle">Liberar no</text>
+<text x="719.0" y="139" text-anchor="middle">navegador</text>
+<rect x="956.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="1019.0" y="247" text-anchor="middle">Ligar</text>
+<text x="1019.0" y="263" text-anchor="middle">a imagem</text>
+<circle cx="1169.0" cy="250.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="1169.0" y="284.0" text-anchor="middle" font-size="13">Segue para</text>
+<text x="1169.0" y="299.0" text-anchor="middle" font-size="13">o processo 2</text>
+<g font-size="13"><circle cx="20" cy="336" r="7" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/><text x="33" y="340">Início</text><circle cx="92" cy="336" r="7" fill="#fde4e1" stroke="#b3261e" stroke-width="3"/><text x="105" y="340">Fim</text><path d="M150 327l9 9-9 9-9-9z" fill="#fff3d6" stroke="#22303f"/><text x="165" y="340">Decisão</text><rect x="230" y="328" width="22" height="15" rx="3" fill="#ece8fb" stroke="#22303f" stroke-width="2"/><text x="259" y="340">Subprocesso, detalhado à parte</text><path d="M466 336h34" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 4"/><text x="508" y="340">Loop: volta e repete</text></g></svg>

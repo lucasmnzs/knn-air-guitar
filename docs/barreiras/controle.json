@@ -1,0 +1,913 @@
+{
+  "projeto": "Ensine sua mão",
+  "versao_catalogo": "1.0.0",
+  "criado_em": "2026-12-30",
+  "modo": "auditoria",
+  "complementos": true,
+  "revisao_padrao_dias": 90,
+  "itens": {
+    "P1": {
+      "status": "ausente",
+      "risco": "Problema sem arquivo próprio",
+      "correcao": "README na etapa 6; base em detalhamento.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "P2": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar",
+      "evidencia": [
+        "docs/arquitetura.md"
+      ],
+      "pendente_de": [
+        "voce"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "P3": {
+      "status": "ausente",
+      "risco": "Nenhum dado gravado",
+      "correcao": "Documentar os CSV na etapa 3",
+      "atualizado_em": "2026-12-30"
+    },
+    "P4": {
+      "status": "nao_se_aplica",
+      "justificativa": "Não há recuperação de textos (RAG): o KNN compara pontos da mão, descrito em docs/estatistica.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "P5": {
+      "status": "ausente",
+      "risco": "Nada medido",
+      "correcao": "Executar docs/estatistica.md nas etapas 3 e 5",
+      "atualizado_em": "2026-12-30"
+    },
+    "P6": {
+      "status": "ausente",
+      "risco": "Falhas reais ainda não registradas",
+      "correcao": "Diário a partir da etapa 1",
+      "atualizado_em": "2026-12-30"
+    },
+    "P7": {
+      "status": "ausente",
+      "risco": "Decisões ainda não testadas",
+      "correcao": "Levar as decisões do detalhamento ao README",
+      "atualizado_em": "2026-12-30"
+    },
+    "P8": {
+      "status": "ausente",
+      "risco": "Sem resultado",
+      "correcao": "Publicar os números após o teste final",
+      "atualizado_em": "2026-12-30"
+    },
+    "R01": {
+      "status": "nao_se_aplica",
+      "justificativa": "O desenho não tem conta, sessão nem área restrita: site estático, em docs/arquitetura.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "R02": {
+      "status": "nao_se_aplica",
+      "justificativa": "O desenho não tem usuários, papéis nem dado de terceiros em servidor",
+      "atualizado_em": "2026-12-30"
+    },
+    "R03": {
+      "status": "ausente",
+      "risco": "Exemplos guardados no navegador ficam legíveis nesse aparelho",
+      "correcao": "Guardar só a pedido, avisar e permitir apagar; HTTPS na publicação",
+      "atualizado_em": "2026-12-30"
+    },
+    "R04": {
+      "status": "ausente",
+      "risco": "Sem endereço publicado",
+      "correcao": "Conferir HTTPS na prévia, etapa 6",
+      "atualizado_em": "2026-12-30"
+    },
+    "R05": {
+      "status": "nao_se_aplica",
+      "justificativa": "O desenho não tem senha: site estático sem login, conta ou cadastro, em docs/arquitetura.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "R06": {
+      "status": "nao_se_aplica",
+      "justificativa": "O desenho não tem banco de dados nem interpretador que receba entrada",
+      "atualizado_em": "2026-12-30"
+    },
+    "R07": {
+      "status": "ok",
+      "evidencia": [
+        "site/js/painel.js",
+        "testes/knn.test.mjs",
+        "comando: node --test testes/ => 27 passaram, 0 falharam"
+      ],
+      "revisar_em": "2027-03-30",
+      "atualizado_em": "2026-12-30"
+    },
+    "R08": {
+      "status": "ausente",
+      "risco": "Robôs podem baixar os 22 MB muitas vezes",
+      "correcao": "Arquivos estáticos gratuitos; conferir limites antes de publicar",
+      "atualizado_em": "2026-12-30"
+    },
+    "R09": {
+      "status": "nao_se_aplica",
+      "justificativa": "O desenho não tem API nem código próprio em servidor: só arquivos estáticos",
+      "atualizado_em": "2026-12-30"
+    },
+    "R10": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar",
+      "evidencia": [
+        "site/terceiros/arquivos.json",
+        "comando: python rodar.py verificar => MediaPipe, modelo e fonte conferidos"
+      ],
+      "pendente_de": [
+        "voce"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R11": {
+      "status": "parcial",
+      "risco": "Texto sem revisão jurídica",
+      "correcao": "Lucas ler; revisão jurídica se o projeto crescer",
+      "evidencia": [
+        "site/privacidade.html"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R12": {
+      "status": "ausente",
+      "risco": "Base legal das métricas não validada",
+      "correcao": "Consentimento como proposta; revisão jurídica",
+      "atualizado_em": "2026-12-30"
+    },
+    "R13": {
+      "status": "ausente",
+      "risco": "Coleta ainda não construída",
+      "correcao": "Guardar só pontos, nunca imagem; testar os arquivos gerados",
+      "atualizado_em": "2026-12-30"
+    },
+    "R14": {
+      "status": "ausente",
+      "risco": "Finalidades em rascunho",
+      "correcao": "Validar a tabela da seção 6 de docs/requisitos.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "R15": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar; parte jurídica com profissional",
+      "evidencia": [
+        "site/js/mao.js",
+        "manual: na primeira visita, nenhum arquivo do MediaPipe foi carregado antes do aceite, por Claude, 2026-12-30"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R16": {
+      "status": "ausente",
+      "risco": "Armazenamento do MediaPipe desconhecido",
+      "correcao": "Inspecionar cookies e armazenamento na etapa 1",
+      "atualizado_em": "2026-12-30"
+    },
+    "R17": {
+      "status": "ausente",
+      "risco": "Visitante sem meio de ver ou apagar os exemplos",
+      "correcao": "Exportar e apagar tudo, F13 e F14",
+      "atualizado_em": "2026-12-30"
+    },
+    "R18": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar",
+      "evidencia": [
+        "site/js/exemplos.js",
+        "comando: node --test testes/ => 27 passaram, 0 falharam"
+      ],
+      "pendente_de": [
+        "voce"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R19": {
+      "status": "ausente",
+      "risco": "Exemplos guardados sem prazo no navegador",
+      "correcao": "Só a pedido, com botão de apagar visível",
+      "atualizado_em": "2026-12-30"
+    },
+    "R20": {
+      "status": "ausente",
+      "risco": "Google e Cloudflare tratam dados pelos próprios termos",
+      "correcao": "Citar os dois na política com links",
+      "atualizado_em": "2026-12-30"
+    },
+    "R21": {
+      "status": "parcial",
+      "risco": "Limites curtos, sem revisão jurídica",
+      "correcao": "Lucas ler e aprovar",
+      "evidencia": [
+        "site/privacidade.html"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R22": {
+      "status": "nao_se_aplica",
+      "justificativa": "Nada é vendido nem cobrado: o desenho não tem preço, plano nem meio de pagamento",
+      "atualizado_em": "2026-12-30"
+    },
+    "R23": {
+      "status": "nao_se_aplica",
+      "justificativa": "Nada é vendido nem cobrado: o desenho não tem preço, plano nem meio de pagamento",
+      "atualizado_em": "2026-12-30"
+    },
+    "R24": {
+      "status": "nao_se_aplica",
+      "justificativa": "Nada é vendido nem cobrado: o desenho não tem preço, plano nem meio de pagamento",
+      "atualizado_em": "2026-12-30"
+    },
+    "R25": {
+      "status": "nao_se_aplica",
+      "justificativa": "Nada é vendido nem cobrado: o desenho não tem preço, plano nem meio de pagamento",
+      "atualizado_em": "2026-12-30"
+    },
+    "R26": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar",
+      "evidencia": [
+        "site/index.html"
+      ],
+      "pendente_de": [
+        "voce"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R27": {
+      "status": "ausente",
+      "risco": "Nota de uma pessoa pode parecer garantia para todas",
+      "correcao": "Mostrar o limite junto do número",
+      "atualizado_em": "2026-12-30"
+    },
+    "R28": {
+      "status": "nao_se_aplica",
+      "justificativa": "O site não terá depoimento, nota nem logotipo de cliente",
+      "atualizado_em": "2026-12-30"
+    },
+    "R29": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar; parte jurídica com profissional",
+      "evidencia": [
+        "site/terceiros/mediapipe/LICENSE",
+        "site/terceiros/fraunces/OFL.txt",
+        "comando: node --test testes/ => 27 passaram, 0 falharam"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R30": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar; parte jurídica com profissional",
+      "evidencia": [
+        "site/index.html"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R31": {
+      "status": "ausente",
+      "risco": "Dados do estudo só no PC",
+      "correcao": "GitHub após o OK; cópia dos CSV antes disso",
+      "atualizado_em": "2026-12-30"
+    },
+    "R32": {
+      "status": "ausente",
+      "risco": "Hospedagem registra acessos",
+      "correcao": "Nenhum log próprio; citar na política",
+      "atualizado_em": "2026-12-30"
+    },
+    "R33": {
+      "status": "ausente",
+      "risco": "Site fora do ar sem aviso",
+      "correcao": "Conferência mensal manual",
+      "atualizado_em": "2026-12-30"
+    },
+    "R34": {
+      "status": "parcial",
+      "risco": "Volta de versão ainda não ensaiada",
+      "correcao": "Ensaiar depois de publicar",
+      "evidencia": [
+        "nuvem/README.md"
+      ],
+      "pendente_de": [
+        "claude"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "R35": {
+      "status": "ausente",
+      "risco": "Sem procedimento de comunicação",
+      "correcao": "Contato no site e passos em nuvem/README.md",
+      "atualizado_em": "2026-12-30"
+    },
+    "R36": {
+      "status": "ausente",
+      "risco": "Sem teste de segurança",
+      "correcao": "Arquivo malicioso, cabeçalhos e rede na etapa 6",
+      "atualizado_em": "2026-12-30"
+    },
+    "R37": {
+      "status": "ausente",
+      "risco": "Código sem revisão",
+      "correcao": "Revisão a cada etapa",
+      "atualizado_em": "2026-12-30"
+    },
+    "R38": {
+      "status": "ausente",
+      "risco": "Conta GitHub ou Cloudflare invadida troca o site",
+      "correcao": "Lucas confirmar verificação em duas etapas",
+      "atualizado_em": "2026-12-30"
+    },
+    "R39": {
+      "status": "ausente",
+      "risco": "Falhas futuras no MediaPipe",
+      "correcao": "Alertas do GitHub e revisão periódica",
+      "atualizado_em": "2026-12-30"
+    },
+    "R40": {
+      "status": "ausente",
+      "risco": "Pendências acima",
+      "correcao": "Portão 5 antes de publicar",
+      "atualizado_em": "2026-12-30"
+    },
+    "C01": {
+      "status": "parcial",
+      "risco": "Construído e testado, mas falta a confirmação de quem decide",
+      "correcao": "Lucas confirmar",
+      "evidencia": [
+        "comando: busca por chaves, senhas, tokens, e-mails e caminhos pessoais no projeto => nada encontrado"
+      ],
+      "pendente_de": [
+        "voce"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "C02": {
+      "status": "nao_se_aplica",
+      "justificativa": "Não há modelo de linguagem, prompt nem ferramenta",
+      "atualizado_em": "2026-12-30"
+    },
+    "C03": {
+      "status": "ausente",
+      "risco": "Arquivo importado pode ser inválido ou enorme",
+      "correcao": "Limite de tamanho, formato conferido e testes",
+      "atualizado_em": "2026-12-30"
+    },
+    "C04": {
+      "status": "nao_se_aplica",
+      "justificativa": "Não recebe webhook nem busca endereço informado pelo visitante",
+      "atualizado_em": "2026-12-30"
+    },
+    "C05": {
+      "status": "nao_se_aplica",
+      "justificativa": "Não há saldo, estoque, compra nem gravação concorrente",
+      "atualizado_em": "2026-12-30"
+    },
+    "C06": {
+      "status": "ausente",
+      "risco": "Pacote falso ou trocado",
+      "correcao": "Nome oficial, versão fixa e hash do npm e do PyPI",
+      "atualizado_em": "2026-12-30"
+    },
+    "C07": {
+      "status": "parcial",
+      "risco": "Aviso para menores não é conferido pelo site",
+      "correcao": "Revisão jurídica",
+      "evidencia": [
+        "site/privacidade.html"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "C08": {
+      "status": "parcial",
+      "risco": "Métricas podem sair do Brasil",
+      "correcao": "Revisão jurídica do texto",
+      "evidencia": [
+        "site/privacidade.html"
+      ],
+      "pendente_de": [
+        "juridico"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "C09": {
+      "status": "parcial",
+      "risco": "Cabeçalhos ainda não conferidos na Cloudflare",
+      "correcao": "Conferir no endereço publicado",
+      "evidencia": [
+        "site/_headers"
+      ],
+      "pendente_de": [
+        "claude"
+      ],
+      "atualizado_em": "2026-12-30"
+    },
+    "C10": {
+      "status": "ausente",
+      "risco": "Erro pode virar comando indevido",
+      "correcao": "Na falha, nenhum comando; testar cada estado da câmera",
+      "atualizado_em": "2026-12-30"
+    },
+    "C11": {
+      "status": "ausente",
+      "risco": "Só haveria produção",
+      "correcao": "Prévia separada antes da versão principal",
+      "atualizado_em": "2026-12-30"
+    },
+    "C12": {
+      "status": "parcial",
+      "risco": "Ensinar acordes exige câmera e gesto",
+      "correcao": "Abertura toca por teclado; testar com leitor de tela",
+      "evidencia": [
+        "site/js/abertura.js"
+      ],
+      "pendente_de": [
+        "claude"
+      ],
+      "atualizado_em": "2026-12-30"
+    }
+  },
+  "historico": [
+    {
+      "em": "2026-12-30",
+      "item": "P4",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R01",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R02",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R05",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R06",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R09",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R22",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R23",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R24",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R25",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R28",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C02",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C04",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C05",
+      "de": "nao_avaliado",
+      "para": "nao_se_aplica"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P1",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P2",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P3",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P5",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P6",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P7",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P8",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R03",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R04",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R07",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R08",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R10",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R11",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R12",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R13",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R14",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R15",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R16",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R17",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R18",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R19",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R20",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R21",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R26",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R27",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R29",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R30",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R31",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R32",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R33",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R34",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R35",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R36",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R37",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R38",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R39",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R40",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C01",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C03",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C06",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C07",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C08",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C09",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C10",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C11",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C12",
+      "de": "nao_avaliado",
+      "para": "ausente"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "P2",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R07",
+      "de": "ausente",
+      "para": "ok"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R10",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R15",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R18",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R29",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R30",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C01",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R26",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R11",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R21",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C07",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C08",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C09",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "R34",
+      "de": "ausente",
+      "para": "parcial"
+    },
+    {
+      "em": "2026-12-30",
+      "item": "C12",
+      "de": "ausente",
+      "para": "parcial"
+    }
+  ]
+}

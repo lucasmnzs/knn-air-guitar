@@ -1,0 +1,8 @@
+{
+  // O nome precisa ser igual ao do projeto no painel da Cloudflare.
+  "name": "ensine-sua-mao",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Só arquivos prontos: não há código rodando no servidor.
+  "assets": { "directory": "../site", "not_found_handling": "404-page" }
+}

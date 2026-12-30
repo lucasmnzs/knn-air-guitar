@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 728" width="1256" height="728" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#22303f">
+<title>Processo 2. Ensinar e tocar (repete a cada quadro da câmera)</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#22303f"/></marker><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1256" height="728" fill="#ffffff"/>
+<text x="12" y="38" font-size="20" font-weight="600">Processo 2. Ensinar e tocar (repete a cada quadro da câmera)</text>
+<rect x="8" y="64" width="1240" height="124" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="64" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 126.0) rotate(-90)" text-anchor="middle" font-weight="600">Pessoa</text>
+<rect x="8" y="188" width="1240" height="124" fill="#f7f9fb" stroke="#8a97a6"/>
+<rect x="8" y="188" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 250.0) rotate(-90)" text-anchor="middle" font-weight="600">Site</text>
+<rect x="8" y="312" width="1240" height="124" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="312" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 374.0) rotate(-90)" text-anchor="middle" font-weight="600">MediaPipe</text>
+<rect x="8" y="436" width="1240" height="248" fill="#f7f9fb" stroke="#8a97a6"/>
+<rect x="8" y="436" width="30" height="248" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 560.0) rotate(-90)" text-anchor="middle" font-weight="600">KNN</text>
+<polyline points="136,250 206,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="269,279 269,345" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="332,374 394,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="419,349 419,279" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="426.0" y="343.0" text-anchor="start" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="356,250 332,250" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<polyline points="419,399 419,469" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="426.0" y="415.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="482,498 544,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="569,523 569,593" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="576.0" y="539.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">ensinar</text>
+<polyline points="506,622 444,622" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="394,622 332,622" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="390.0" y="615.0" text-anchor="end" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="419,647 419,672 181,672 181,266 206,266" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="426.0" y="663.0" text-anchor="start" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="206,622 181,622 181,266 206,266" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<polyline points="594,498 656,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="598.0" y="491.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">tocar</text>
+<polyline points="782,498 844,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="869,473 869,279" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="876.0" y="467.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="869,523 869,593" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="876.0" y="539.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="932,250 956,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="932,622 1019,622 1019,279" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="1019,221 1019,151" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="994,126 632,126" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="990.0" y="119.0" text-anchor="end" font-size="13" font-weight="600" fill="#c2410c">sim</text>
+<polyline points="506,126 269,126 269,221" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<polyline points="1044,126 1106,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="1048.0" y="119.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="1169,155 1169,233" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<circle cx="119.0" cy="250.0" r="17" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="119.0" y="284.0" text-anchor="middle" font-size="13">Câmera</text>
+<text x="119.0" y="299.0" text-anchor="middle" font-size="13">ligada</text>
+<rect x="206.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="247" text-anchor="middle">Pegar</text>
+<text x="269.0" y="263" text-anchor="middle">um quadro</text>
+<rect x="206.0" y="345.0" width="126" height="58" rx="8" fill="#ece8fb" stroke="#22303f" stroke-width="2.2"/>
+<text x="269.0" y="364" text-anchor="middle">Achar os 21</text>
+<text x="269.0" y="380" text-anchor="middle">pontos (3)</text>
+<rect x="263.0" y="390.0" width="12" height="12" fill="#fff" stroke="#22303f"/><path d="M265.0 396.0h8M269.0 392.0v8" stroke="#22303f"/>
+<path d="M419.0 349.0 444.0 374.0 419.0 399.0 394.0 374.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 368.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="408.0" text-anchor="end" font-size="13">Achou</text>
+<text x="405.0" y="423.0" text-anchor="end" font-size="13">a mão?</text>
+<rect x="356.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="419.0" y="247" text-anchor="middle">Avisar:</text>
+<text x="419.0" y="263" text-anchor="middle">mostre a mão</text>
+<rect x="356.0" y="469.0" width="126" height="58" rx="8" fill="#ece8fb" stroke="#22303f" stroke-width="2.2"/>
+<text x="419.0" y="488" text-anchor="middle">Preparar os</text>
+<text x="419.0" y="504" text-anchor="middle">pontos (4)</text>
+<rect x="413.0" y="514.0" width="12" height="12" fill="#fff" stroke="#22303f"/><path d="M415.0 520.0h8M419.0 516.0v8" stroke="#22303f"/>
+<path d="M569.0 473.0 594.0 498.0 569.0 523.0 544.0 498.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M563.0 492.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="555.0" y="532.0" text-anchor="end" font-size="13">Qual</text>
+<text x="555.0" y="547.0" text-anchor="end" font-size="13">modo?</text>
+<rect x="506.0" y="593.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="619" text-anchor="middle">Guardar</text>
+<text x="569.0" y="635" text-anchor="middle">o exemplo</text>
+<path d="M419.0 597.0 444.0 622.0 419.0 647.0 394.0 622.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 616.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="656.0" text-anchor="end" font-size="13">Já basta?</text>
+<rect x="206.0" y="593.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="619" text-anchor="middle">Liberar</text>
+<text x="269.0" y="635" text-anchor="middle">o violão</text>
+<rect x="656.0" y="469.0" width="126" height="58" rx="8" fill="#ece8fb" stroke="#22303f" stroke-width="2.2"/>
+<text x="719.0" y="488" text-anchor="middle">Reconhecer</text>
+<text x="719.0" y="504" text-anchor="middle">o gesto (4)</text>
+<rect x="713.0" y="514.0" width="12" height="12" fill="#fff" stroke="#22303f"/><path d="M715.0 520.0h8M719.0 516.0v8" stroke="#22303f"/>
+<path d="M869.0 473.0 894.0 498.0 869.0 523.0 844.0 498.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M863.0 492.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="855.0" y="532.0" text-anchor="end" font-size="13">Tem</text>
+<text x="855.0" y="547.0" text-anchor="end" font-size="13">certeza?</text>
+<rect x="806.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="869.0" y="247" text-anchor="middle">Tocar</text>
+<text x="869.0" y="263" text-anchor="middle">o acorde</text>
+<rect x="806.0" y="593.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="869.0" y="619" text-anchor="middle">Não trocar</text>
+<text x="869.0" y="635" text-anchor="middle">de acorde</text>
+<rect x="956.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="1019.0" y="247" text-anchor="middle">Mostrar vizinhos</text>
+<text x="1019.0" y="263" text-anchor="middle">e votos</text>
+<path d="M1019.0 101.0 1044.0 126.0 1019.0 151.0 994.0 126.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M1013.0 120.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="1005.0" y="160.0" text-anchor="end" font-size="13">Continua?</text>
+<rect x="506.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="123" text-anchor="middle">Fazer o</text>
+<text x="569.0" y="139" text-anchor="middle">próximo gesto</text>
+<rect x="1106.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="1169.0" y="123" text-anchor="middle">Desligar</text>
+<text x="1169.0" y="139" text-anchor="middle">a câmera</text>
+<circle cx="1169.0" cy="250.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="1169.0" y="284.0" text-anchor="middle" font-size="13">Fim</text>
+<g font-size="13"><circle cx="20" cy="708" r="7" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/><text x="33" y="712">Início</text><circle cx="92" cy="708" r="7" fill="#fde4e1" stroke="#b3261e" stroke-width="3"/><text x="105" y="712">Fim</text><path d="M150 699l9 9-9 9-9-9z" fill="#fff3d6" stroke="#22303f"/><text x="165" y="712">Decisão</text><rect x="230" y="700" width="22" height="15" rx="3" fill="#ece8fb" stroke="#22303f" stroke-width="2"/><text x="259" y="712">Subprocesso, detalhado à parte</text><path d="M466 708h34" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 4"/><text x="508" y="712">Loop: volta e repete</text></g></svg>

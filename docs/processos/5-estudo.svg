@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 480" width="1256" height="480" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#22303f">
+<title>Processo 5. Estudo que escolhe as regras</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#22303f"/></marker><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1256" height="480" fill="#ffffff"/>
+<text x="12" y="38" font-size="20" font-weight="600">Processo 5. Estudo que escolhe as regras</text>
+<rect x="8" y="64" width="1240" height="124" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="64" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 126.0) rotate(-90)" text-anchor="middle" font-weight="600">Lucas</text>
+<rect x="8" y="188" width="1240" height="248" fill="#f7f9fb" stroke="#8a97a6"/>
+<rect x="8" y="188" width="30" height="248" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 312.0) rotate(-90)" text-anchor="middle" font-weight="600">Programa</text>
+<polyline points="136,126 206,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="332,126 394,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="419,101 419,80 269,80 269,97" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="426.0" y="95.0" text-anchor="start" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="419,151 419,221" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="426.0" y="167.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="482,250 506,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="632,250 694,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="719,225 719,204 569,204 569,221" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="726.0" y="219.0" text-anchor="start" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="744,250 806,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="748.0" y="243.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="932,250 1019,250 1019,151" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="994,126 932,126" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="990.0" y="119.0" text-anchor="end" font-size="13" font-weight="600" fill="#c2410c">não</text>
+<polyline points="869,155 869,221" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<polyline points="1044,126 1169,126 1169,221" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="1048.0" y="119.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="1169,279 1169,345" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="1106,374 1036,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<circle cx="119.0" cy="126.0" r="17" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="119.0" y="160.0" text-anchor="middle" font-size="13">Plano pronto</text>
+<rect x="206.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="123" text-anchor="middle">Gravar uma</text>
+<text x="269.0" y="139" text-anchor="middle">sessão</text>
+<path d="M419.0 101.0 444.0 126.0 419.0 151.0 394.0 126.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 120.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="160.0" text-anchor="end" font-size="13">Fez as 5</text>
+<text x="405.0" y="175.0" text-anchor="end" font-size="13">sessões?</text>
+<rect x="356.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="419.0" y="247" text-anchor="middle">Separar por</text>
+<text x="419.0" y="263" text-anchor="middle">gravação inteira</text>
+<rect x="506.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="247" text-anchor="middle">Medir uma</text>
+<text x="569.0" y="263" text-anchor="middle">combinação</text>
+<path d="M719.0 225.0 744.0 250.0 719.0 275.0 694.0 250.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M713.0 244.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="705.0" y="284.0" text-anchor="end" font-size="13">Fez as</text>
+<text x="705.0" y="299.0" text-anchor="end" font-size="13">120?</text>
+<rect x="806.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="869.0" y="247" text-anchor="middle">Escolher</text>
+<text x="869.0" y="263" text-anchor="middle">regras e cortes</text>
+<path d="M1019.0 101.0 1044.0 126.0 1019.0 151.0 994.0 126.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M1013.0 120.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="1005.0" y="160.0" text-anchor="end" font-size="13">Aprova?</text>
+<rect x="806.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="869.0" y="123" text-anchor="middle">Pedir ajuste</text>
+<text x="869.0" y="139" text-anchor="middle">dos cortes</text>
+<rect x="1106.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="1169.0" y="247" text-anchor="middle">Travar</text>
+<text x="1169.0" y="263" text-anchor="middle">as regras</text>
+<rect x="1106.0" y="345.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="1169.0" y="371" text-anchor="middle">Teste final,</text>
+<text x="1169.0" y="387" text-anchor="middle">uma única vez</text>
+<circle cx="1019.0" cy="374.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="1019.0" y="408.0" text-anchor="middle" font-size="13">Notas e</text>
+<text x="1019.0" y="423.0" text-anchor="middle" font-size="13">margens de erro</text>
+<g font-size="13"><circle cx="20" cy="460" r="7" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/><text x="33" y="464">Início</text><circle cx="92" cy="460" r="7" fill="#fde4e1" stroke="#b3261e" stroke-width="3"/><text x="105" y="464">Fim</text><path d="M150 451l9 9-9 9-9-9z" fill="#fff3d6" stroke="#22303f"/><text x="165" y="464">Decisão</text><rect x="230" y="452" width="22" height="15" rx="3" fill="#ece8fb" stroke="#22303f" stroke-width="2"/><text x="259" y="464">Subprocesso, detalhado à parte</text><path d="M466 460h34" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 4"/><text x="508" y="464">Loop: volta e repete</text></g></svg>

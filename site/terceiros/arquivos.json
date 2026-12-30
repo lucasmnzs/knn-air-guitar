@@ -1,0 +1,34 @@
+[
+  {
+    "arquivo": "modelo/hand_landmarker.task",
+    "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+  },
+  {
+    "arquivo": "terceiros/mediapipe/LICENSE",
+    "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8"
+  },
+  {
+    "arquivo": "terceiros/mediapipe/NOTICE",
+    "sha256": "44210917e6f97ec62d50fdf5910325779fa61b3007cbeaf688476ebeffd043db"
+  },
+  {
+    "arquivo": "terceiros/mediapipe/vision_bundle.mjs",
+    "sha256": "841243fae6e875aabc14ee1578edb8ca3eb718aaa2914685dedb9ad198a5e43e"
+  },
+  {
+    "arquivo": "terceiros/mediapipe/wasm/vision_wasm_internal.js",
+    "sha256": "67b4ad679449712b3711f2979a580f893980e05e6ccec74c89149094387ed8b4"
+  },
+  {
+    "arquivo": "terceiros/mediapipe/wasm/vision_wasm_internal.wasm",
+    "sha256": "19a52123f13011bc106556d5c40f5deda922e01220ebb9acca9b2c7292bd0122"
+  },
+  {
+    "arquivo": "terceiros/fraunces/fraunces-600.woff2",
+    "sha256": "3a1de7711d147bad4422825045f87597fd77cca72e7c96d3b0a81735d00dda82"
+  },
+  {
+    "arquivo": "terceiros/fraunces/OFL.txt",
+    "sha256": "0bc0daaa78b715774d4ad27d7f4ee8b436f48cef8e2f773531a8f22e27c06248"
+  }
+]

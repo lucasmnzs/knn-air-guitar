@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 956 604" width="956" height="604" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#22303f">
+<title>Subprocesso 4. Preparar os pontos e reconhecer o gesto (KNN)</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#22303f"/></marker><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c2410c"/></marker></defs>
+<rect width="956" height="604" fill="#ffffff"/>
+<text x="12" y="38" font-size="20" font-weight="600">Subprocesso 4. Preparar os pontos e reconhecer o gesto (KNN)</text>
+<rect x="8" y="64" width="940" height="124" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="64" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 126.0) rotate(-90)" text-anchor="middle" font-weight="600">Preparar</text>
+<rect x="8" y="188" width="940" height="124" fill="#f7f9fb" stroke="#8a97a6"/>
+<rect x="8" y="188" width="30" height="124" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 250.0) rotate(-90)" text-anchor="middle" font-weight="600">Comparar</text>
+<rect x="8" y="312" width="940" height="248" fill="#ffffff" stroke="#8a97a6"/>
+<rect x="8" y="312" width="30" height="248" fill="#e6ecf2" stroke="#8a97a6"/>
+<text transform="translate(28 436.0) rotate(-90)" text-anchor="middle" font-weight="600">Decidir</text>
+<polyline points="136,126 206,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="332,126 356,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="482,126 506,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="632,126 656,126" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="719,155 719,182 159,182 159,250 206,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="332,250 394,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="419,225 419,204 269,204 269,221" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#l)"/>
+<text x="426.0" y="219.0" text-anchor="start" font-size="13" font-weight="600" fill="#c2410c">sim</text>
+<polyline points="444,250 506,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="448.0" y="243.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="632,250 656,250" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="719,279 719,304 159,304 159,374 244,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="294,374 394,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="298.0" y="367.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="444,374 544,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="448.0" y="367.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="594,374 656,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="598.0" y="367.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">sim</text>
+<polyline points="782,374 852,374" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="269,399 269,469" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="276.0" y="415.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="419,399 419,498 332,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="426.0" y="415.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="206,498 136,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<polyline points="569,399 569,469" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<text x="576.0" y="415.0" text-anchor="start" font-size="13" font-weight="600" fill="#22303f">não</text>
+<polyline points="632,498 702,498" fill="none" stroke="#22303f" stroke-width="1.8" marker-end="url(#s)"/>
+<circle cx="119.0" cy="126.0" r="17" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="119.0" y="160.0" text-anchor="middle" font-size="13">21 pontos</text>
+<rect x="206.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="123" text-anchor="middle">Corrigir a</text>
+<text x="269.0" y="139" text-anchor="middle">proporção</text>
+<rect x="356.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="419.0" y="123" text-anchor="middle">Punho vira</text>
+<text x="419.0" y="139" text-anchor="middle">o ponto zero</text>
+<rect x="506.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="123" text-anchor="middle">Dividir pelo</text>
+<text x="569.0" y="139" text-anchor="middle">tamanho da mão</text>
+<rect x="656.0" y="97.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="719.0" y="123" text-anchor="middle">Espelhar, se for</text>
+<text x="719.0" y="139" text-anchor="middle">a esquerda</text>
+<rect x="206.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="247" text-anchor="middle">Medir distância</text>
+<text x="269.0" y="263" text-anchor="middle">a um exemplo</text>
+<path d="M419.0 225.0 444.0 250.0 419.0 275.0 394.0 250.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 244.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="284.0" text-anchor="end" font-size="13">Falta</text>
+<text x="405.0" y="299.0" text-anchor="end" font-size="13">exemplo?</text>
+<rect x="506.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="247" text-anchor="middle">Pegar os k</text>
+<text x="569.0" y="263" text-anchor="middle">mais próximos</text>
+<rect x="656.0" y="221.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="719.0" y="247" text-anchor="middle">Contar</text>
+<text x="719.0" y="263" text-anchor="middle">os votos</text>
+<path d="M269.0 349.0 294.0 374.0 269.0 399.0 244.0 374.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M263.0 368.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="255.0" y="408.0" text-anchor="end" font-size="13">Está</text>
+<text x="255.0" y="423.0" text-anchor="end" font-size="13">perto?</text>
+<path d="M419.0 349.0 444.0 374.0 419.0 399.0 394.0 374.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M413.0 368.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="405.0" y="408.0" text-anchor="end" font-size="13">Maioria</text>
+<text x="405.0" y="423.0" text-anchor="end" font-size="13">clara?</text>
+<path d="M569.0 349.0 594.0 374.0 569.0 399.0 544.0 374.0z" fill="#fff3d6" stroke="#22303f" stroke-width="1.6"/>
+<path d="M563.0 368.0l12 12m0-12l-12 12" stroke="#22303f" stroke-width="2.4"/>
+<text x="555.0" y="408.0" text-anchor="end" font-size="13">Repetiu nos</text>
+<text x="555.0" y="423.0" text-anchor="end" font-size="13">quadros?</text>
+<rect x="656.0" y="345.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="719.0" y="371" text-anchor="middle">Trocar</text>
+<text x="719.0" y="387" text-anchor="middle">de acorde</text>
+<circle cx="869.0" cy="374.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="869.0" y="408.0" text-anchor="middle" font-size="13">Gesto</text>
+<rect x="206.0" y="469.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="269.0" y="495" text-anchor="middle">Não</text>
+<text x="269.0" y="511" text-anchor="middle">reconheci</text>
+<circle cx="119.0" cy="498.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="119.0" y="532.0" text-anchor="middle" font-size="13">Sem acorde</text>
+<rect x="506.0" y="469.0" width="126" height="58" rx="8" fill="#e3f4f0" stroke="#22303f" stroke-width="1.4"/>
+<text x="569.0" y="495" text-anchor="middle">Manter o</text>
+<text x="569.0" y="511" text-anchor="middle">acorde atual</text>
+<circle cx="719.0" cy="498.0" r="17" fill="#fde4e1" stroke="#b3261e" stroke-width="4"/>
+<text x="719.0" y="532.0" text-anchor="middle" font-size="13">Sem mudança</text>
+<g font-size="13"><circle cx="20" cy="584" r="7" fill="#dff5e1" stroke="#2e7d32" stroke-width="1.8"/><text x="33" y="588">Início</text><circle cx="92" cy="584" r="7" fill="#fde4e1" stroke="#b3261e" stroke-width="3"/><text x="105" y="588">Fim</text><path d="M150 575l9 9-9 9-9-9z" fill="#fff3d6" stroke="#22303f"/><text x="165" y="588">Decisão</text><rect x="230" y="576" width="22" height="15" rx="3" fill="#ece8fb" stroke="#22303f" stroke-width="2"/><text x="259" y="588">Subprocesso, detalhado à parte</text><path d="M466 584h34" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 4"/><text x="508" y="588">Loop: volta e repete</text></g></svg>
