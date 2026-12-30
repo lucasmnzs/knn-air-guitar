@@ -4,7 +4,7 @@ A Cloudflare fica ligada ao GitHub. Cada `push` na branch `main` publica a pasta
 
 | Campo no painel | Valor |
 |---|---|
-| Nome do projeto | `ensine-sua-mao` |
+| Nome do projeto | `knn-air-guitar` |
 | Comando de build | vazio |
 | Comando de deploy | `npx wrangler deploy` |
 | Diretório raiz | `nuvem` |
