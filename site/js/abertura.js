@@ -6,7 +6,7 @@ const AMOSTRAS = ["Sol maior", "Dó maior", "Lá maior", "Ré maior", "Fá maior
 const VAO = 30; // pontos de tela entre as cordas
 const VIBRA = 900;
 
-export function montarAbertura({ tela, vao, botoes, som }) {
+export function montarAbertura({ tela, vao, convite, botoes, som }) {
   const cordas = new Cordas();
   const calmo = matchMedia("(prefers-reduced-motion: reduce)");
   const fundo = document.createElement("canvas");
@@ -103,6 +103,33 @@ export function montarAbertura({ tela, vao, botoes, som }) {
     botoes.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.acorde === nome));
   }
 
+  function tocarAcorde() {
+    const notas = notasDo(acorde);
+    som.acorde(notas);
+    toques = notas.map((n) => (n === null ? -Infinity : performance.now()));
+    pedir();
+  }
+
+  const pertoDasCordas = (e) => Math.abs(e.clientY - tela.getBoundingClientRect().top - meio) < VAO * 4;
+
+  // O navegador só libera o som depois de um clique, toque ou tecla. Passar o mouse não conta, e no celular o que vale é
+  // soltar o dedo. Por isso qualquer gesto na página tenta liberar, e o primeiro nas cordas já toca o acorde.
+  const GESTOS = ["pointerdown", "pointerup", "touchend", "click", "keydown"];
+  async function liberar(e) {
+    const noConvite = e.target === convite;
+    if (noConvite && e.type !== "click") return; // o clique vem logo depois
+    const nasCordas = noConvite || (e.target === tela && e.type.startsWith("pointer") && pertoDasCordas(e));
+    await som.ligar();
+    if (convite.hidden) return;
+    GESTOS.forEach((g) => document.removeEventListener(g, liberar));
+    const focado = document.activeElement === convite;
+    convite.hidden = true;
+    if (focado) botoes.querySelector("button").focus({ preventScroll: true });
+    if (nasCordas) tocarAcorde();
+  }
+  GESTOS.forEach((g) => document.addEventListener(g, liberar));
+  convite.hidden = false;
+
   for (const nome of AMOSTRAS) {
     const b = Object.assign(document.createElement("button"), { type: "button", textContent: nome.split(" ")[0] });
     b.dataset.acorde = nome;
@@ -110,10 +137,7 @@ export function montarAbertura({ tela, vao, botoes, som }) {
     b.addEventListener("click", async () => {
       escolher(nome);
       await som.ligar();
-      const notas = notasDo(nome);
-      som.acorde(notas);
-      toques = notas.map((n) => (n === null ? -Infinity : performance.now()));
-      pedir();
+      tocarAcorde();
     });
     botoes.append(b);
   }
@@ -124,12 +148,12 @@ export function montarAbertura({ tela, vao, botoes, som }) {
     const notas = notasDo(acorde);
     for (const { corda, forca, espera } of cordas.passar(fracao, 0.5, performance.now())) {
       if (notas[corda] === null) continue;
-      som.tocar(corda, notas[corda], forca, espera); // antes do primeiro clique, só a corda treme
+      if (som.ligado) som.tocar(corda, notas[corda], forca, espera); // antes do primeiro gesto, só a corda treme
       toques[corda] = performance.now();
       pedir();
     }
   };
-  tela.addEventListener("pointerdown", (e) => { som.ligar(); mexeu(e); });
+  tela.addEventListener("pointerdown", mexeu);
   tela.addEventListener("pointermove", mexeu);
   tela.addEventListener("pointerleave", () => cordas.zerar());
   // No celular, arrastar em cima das cordas toca; fora delas, a página rola.

@@ -35,7 +35,9 @@ label { cursor: pointer; }
 #abertura :is(a, button, label) { pointer-events: auto; }
 h1 { font-size: clamp(3.6rem, 10.5vw, 9.2rem); letter-spacing: -.045em; line-height: .88; }
 .titulo p { margin-top: 20px; max-width: 46ch; font-size: clamp(1.1rem, 1.6vw, 1.3rem); line-height: 1.4; }
-#vao { grid-area: 3 / 1 / 4 / -1; }
+#vao { grid-area: 3 / 1 / 4 / -1; display: grid; place-items: center; }
+#convite { min-height: 56px; padding: 12px 28px; background: var(--marfim); border-color: var(--madeira); font-size: 1.1rem; }
+#convite:hover { background: #fff; }
 #inicio { grid-area: 2 / 1; margin-top: 22px; display: grid; gap: 14px; justify-items: start; align-content: start; max-width: 500px; }
 .aceite { display: flex; gap: 12px; line-height: 1.4; }
 #inicio .principal { min-height: 56px; padding: 12px 30px; font-size: 1.15rem; }

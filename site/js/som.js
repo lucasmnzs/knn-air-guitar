@@ -64,6 +64,9 @@ export class Som {
     return this.contexto.resume();
   }
 
+  // Falso enquanto o navegador segura o som, à espera de um gesto da pessoa.
+  get ligado() { return this.contexto?.state === "running"; }
+
   // Calcula as notas antes, para a primeira palhetada não atrasar.
   preparar(notas) {
     for (const midi of notas) {

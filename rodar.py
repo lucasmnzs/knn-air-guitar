@@ -19,6 +19,7 @@ PORTA = 8607
 
 
 class Servidor(ThreadingHTTPServer):
+    request_queue_size = 64  # o padrão, 5, recusa arquivos quando o navegador pede muitos ao mesmo tempo
     # No Windows, sem isto, dois servidores conseguem usar a mesma porta sem erro.
     allow_reuse_address = sys.platform != "win32"
 

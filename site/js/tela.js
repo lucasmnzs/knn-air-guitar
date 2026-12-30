@@ -274,7 +274,7 @@ document.addEventListener("visibilitychange", () => {
     avisar("A câmera foi desligada porque você saiu desta aba.");
   }
 });
-montarAbertura({ tela: $("tampo"), vao: $("vao"), botoes: $("amostras"), som });
+montarAbertura({ tela: $("tampo"), vao: $("vao"), convite: $("convite"), botoes: $("amostras"), som });
 // O navegador pode restaurar as caixas marcadas de uma visita anterior. O aceite sempre começa vazio.
 $("aceite").checked = false;
 $("ligar").disabled = true;
