@@ -2,6 +2,10 @@
 
 **Um violão no ar, tocado pela webcam. Você inventa uma posição de mão para cada acorde, e um KNN aprende na hora.**
 
+### [Abrir o site](https://ensine-sua-mao.lucca-menezes.workers.dev/)
+
+Abre direto no navegador, sem instalar nada. Ao ligar a câmera, o navegador baixa cerca de 22 MB, antes da compressão, então prefira o Wi-Fi.
+
 ![Página inicial: o título Ensine sua mão sobre o tampo de um violão](site/previa.png)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-sem_framework-F7DF1E?logo=javascript&logoColor=black)
